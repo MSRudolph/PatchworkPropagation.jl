@@ -1,0 +1,7 @@
+# the versions Pkg resolved on one machine; Project.toml holds the requirements
+Manifest*.toml
+
+# outputs of julia --code-coverage and --track-allocation
+*.jl.cov
+*.jl.*.cov
+*.jl.mem

@@ -1,0 +1,15 @@
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+MajoranaPropagation = "c1ba0b60-2606-4ffc-8aea-7c4a0f2726e4"
+PauliPropagation = "293282d5-3c99-4fb6-92d0-fd3280a19750"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+
+[sources]
+MajoranaPropagation = {url = "https://github.com/SparqleSim/MajoranaPropagation.jl", rev = "0468e7458c9cc77d42069c8340dad491b71be01f"}
+
+[compat]
+MajoranaPropagation = "0.5"
+PauliPropagation = "0.9.1"
+julia = "1.11"
